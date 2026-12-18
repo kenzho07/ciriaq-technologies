@@ -10,6 +10,7 @@ Website: https://kenzho07.github.io/ciriaq-technologies/
 | App | Platform | Privacy policy |
 |---|---|---|
 | **CiriaQ Vault Authenticator**: offline two-step verification codes, encrypted on your phone, no account | Android | [Web page](https://kenzho07.github.io/ciriaq-technologies/apps/ciriaq-vault/privacy-policy.html) · [Text](apps/ciriaq-vault/privacy-policy.md) |
+| **NUTRILOG – Intelligent Food and Nutrition Tracker**: offline food diary, meal plan and food scan, encrypted on your phone, no account | Android | [Web page](https://kenzho07.github.io/ciriaq-technologies/apps/nutrilog/privacy-policy.html) · [Text](apps/nutrilog/privacy-policy.md) |
 
 ## Adding an app
 
