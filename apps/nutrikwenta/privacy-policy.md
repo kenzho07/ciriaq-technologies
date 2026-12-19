@@ -1,8 +1,8 @@
-# NUTRILOG Privacy Policy
+# CiriaQ NutriKwenta Privacy Policy
 
 Last updated: 19 December 2026
 
-NUTRILOG – Intelligent Food and Nutrition Tracker ("NUTRILOG", "the app") is made by CiriaQ Technologies ("we"). This policy explains what the app does with your information. "NUTRILOG" is a working name and may change before or after release.
+CiriaQ NutriKwenta – Intelligent Food and Nutrition Tracker ("NutriKwenta", "the app") is made by CiriaQ Technologies ("we"). This policy explains what the app does with your information.
 
 ## The short version
 
@@ -54,7 +54,7 @@ Under the Philippine Data Privacy Act of 2012 you have the right to be informed,
 
 - **See and correct**: Profile → Edit details, and the Diary, Recipes, Pantry and Grocery screens.
 - **Delete single items**: remove diary items, recipes, pantry items and your own foods in the app.
-- **Delete everything**: Profile → Security → **Delete all data**. This erases the database and its key. It cannot be undone. Uninstalling the app, or Android Settings → Apps → NUTRILOG → Storage → Clear storage, does the same.
+- **Delete everything**: Profile → Security → **Delete all data**. This erases the database and its key. It cannot be undone. Uninstalling the app, or Android Settings → Apps → NutriKwenta → Storage → Clear storage, does the same.
 
 **There is no backup in this version.** If you uninstall the app, reset or change your phone, your data is gone, and we cannot recover it because we never had it.
 
@@ -64,11 +64,11 @@ Calorie targets, insights and allergy warnings are general information to help y
 
 ## Children
 
-NUTRILOG is for people **13 years old and above**. It is not made for children under 13. Users under 18 are not given weight-loss targets.
+NutriKwenta is for people **13 years old and above**. It is not made for children under 13. Users under 18 are not given weight-loss targets.
 
 ## Changes to this policy
 
-If this policy changes, we will publish the new version with a new date at https://kenzho07.github.io/ciriaq-technologies/apps/nutrilog/privacy-policy.html, and update the summary inside the app.
+If this policy changes, we will publish the new version with a new date at https://kenzho07.github.io/ciriaq-technologies/apps/nutrikwenta/privacy-policy.html, and update the summary inside the app.
 
 ## Contact
 
